@@ -9,7 +9,7 @@ id serial primary key ,
     modeleVoiture "modele"
 );
 create table pieceAuto(
-    id serial primary key ,
+    id serial primary key,
     id_modele_voiture int not null references modeleVoiture(id),
     serialNumber VARCHAR(50) not null ,
     price NUMERIC(10,2) NOT NULL
